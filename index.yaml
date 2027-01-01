@@ -217,6 +217,32 @@ entries:
   - annotations:
       category: Infrastructure
     apiVersion: v2
+    appVersion: 1.9.5
+    created: "2027-01-01T14:04:57.319093285Z"
+    description: A Kubernetes operator for managing Kafka backup and restore operations
+    digest: 2fbccda6188ecb9d87d497befc4b62bcbbbd04ba92ffda0c71b58b0015fd6622
+    home: https://github.com/osodevops/kafka-backup-operator
+    icon: https://raw.githubusercontent.com/osodevops/kafka-backup-operator/main/docs/icon.png
+    keywords:
+    - kafka
+    - backup
+    - restore
+    - operator
+    - disaster-recovery
+    maintainers:
+    - email: dev@oso.sh
+      name: sionsmith
+      url: https://github.com/sionsmith
+    name: kafka-backup-operator
+    sources:
+    - https://github.com/osodevops/kafka-backup-operator
+    type: application
+    urls:
+    - https://github.com/osodevops/helm-charts/releases/download/kafka-backup-operator-1.9.5/kafka-backup-operator-1.9.5.tgz
+    version: 1.9.5
+  - annotations:
+      category: Infrastructure
+    apiVersion: v2
     appVersion: 1.9.2
     created: "2026-11-24T09:09:18.862027366Z"
     description: A Kubernetes operator for managing Kafka backup and restore operations
@@ -1873,4 +1899,4 @@ entries:
     urls:
     - https://github.com/osodevops/helm-charts/releases/download/strimzi-backup-operator-0.1.0/strimzi-backup-operator-0.1.0.tgz
     version: 0.1.0
-generated: "2027-01-01T14:04:11.922731118Z"
+generated: "2027-01-01T14:04:57.319251373Z"
